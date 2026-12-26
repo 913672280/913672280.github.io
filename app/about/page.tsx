@@ -20,7 +20,7 @@ export default function AboutPage() {
         <section className="grid items-start gap-12 md:grid-cols-[1.3fr_1fr]">
           <div className="border-foreground/10 bg-background/95 rounded-3xl border p-7 sm:p-10">
             <h2 className="mb-6 text-2xl font-medium">
-              你好，我是{profile.name}。
+              你好，我是 {profile.nickname}。
             </h2>
             <div className="text-foreground/70 space-y-5 text-base leading-8">
               {profile.about.map((p) => (
