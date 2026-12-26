@@ -7,7 +7,7 @@ import { createMetadata } from "@/lib/metadata";
 export const metadata = createMetadata({
   title: "项目",
   path: "/projects",
-  description: "杨杰添正在开展的 AI 内容创作、个人 AI 助理与个人网站实践。",
+  description: "Torian正在开展的 AI 内容创作、个人 AI 助理与个人网站实践。",
 });
 export default function ProjectsPage() {
   return (

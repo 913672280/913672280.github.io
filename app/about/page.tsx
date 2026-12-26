@@ -8,7 +8,7 @@ import { createMetadata } from "@/lib/metadata";
 export const metadata = createMetadata({
   title: "关于我",
   path: "/about",
-  description: "认识杨杰添，以及他的 AI 内容创作、工具实践与工作背景。",
+  description: "认识Torian，以及他的 AI 内容创作、工具实践与工作背景。",
 });
 export default function AboutPage() {
   return (

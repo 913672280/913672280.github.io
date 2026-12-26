@@ -1,9 +1,9 @@
 export const profile = {
-  name: "杨杰添",
+  name: "Torian",
   nickname: "Torian",
-  romanName: "YANG JIETIAN",
+  romanName: "TORIAN",
   email: "18938305709@163.com",
-  description: "杨杰添的个人网站，记录 AI 内容创作、个人 AI 助理与工具实践。",
+  description: "Torian的个人网站，记录 AI 内容创作、个人 AI 助理与工具实践。",
   intro:
     "目前主要在做 AI 内容创作，也在搭建自己的个人 AI 助理。这里记录我正在尝试的方向，以及一步步做出来的东西。",
   about: [

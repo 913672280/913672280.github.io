@@ -5,7 +5,7 @@ import { createMetadata } from "@/lib/metadata";
 export const metadata = createMetadata({
   title: "联系",
   path: "/contact",
-  description: "通过邮箱联系杨杰添，交流内容创作与 AI 工具实践。",
+  description: "通过邮箱联系Torian，交流内容创作与 AI 工具实践。",
 });
 export default function ContactPage() {
   return (

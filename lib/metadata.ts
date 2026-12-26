@@ -5,7 +5,7 @@ export const siteConfig = {
   name: profile.name,
   description: profile.description,
   url: configuredUrl || "http://127.0.0.1:3000",
-  ogImage: "/og-image.png",
+  ogImage: "/torian-avatar.png",
   isPublic: Boolean(configuredUrl),
 };
 export function createMetadata({
@@ -40,8 +40,8 @@ export function createMetadata({
       images: [
         {
           url: siteConfig.ogImage,
-          width: 1200,
-          height: 630,
+          width: 1254,
+          height: 1254,
           alt: `${profile.name}的个人网站`,
         },
       ],
