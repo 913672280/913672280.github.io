@@ -9,10 +9,10 @@ export function Portrait() {
   return (
     <div className="border-foreground/10 relative mx-auto w-full max-w-88 overflow-hidden rounded-[2rem] border bg-white shadow-sm">
       <Image
-        src="/yang-jietian.jpg"
-        alt="杨杰添本人照片"
-        width={893}
-        height={1191}
+        src="/yang-jietian-avatar.png"
+        alt="杨杰添的像素风头像"
+        width={1254}
+        height={1254}
         priority
         className="h-auto w-full object-cover"
         sizes="(max-width: 767px) 85vw, 352px"
